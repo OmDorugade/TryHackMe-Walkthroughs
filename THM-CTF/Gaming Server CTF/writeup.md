@@ -52,6 +52,8 @@ This reveals a **private key**, which can be used for further exploitation.
 
 ### Cracking the Private Key
 
+
+
 * ```john --wordlists dict.list --format=SSH idkey.hash```
 
 After cracking, we get the passphrase for the RSA private key.
