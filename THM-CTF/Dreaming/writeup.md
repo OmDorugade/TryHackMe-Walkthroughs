@@ -116,6 +116,7 @@ We added reverse shell code to get access of Morpheus :
 
 Set up listner and got our access :
 
+  <img width="897" height="351" alt="image" src="https://github.com/user-attachments/assets/b912693f-e717-4934-a4cd-344280974ed6" />
 
 
 
