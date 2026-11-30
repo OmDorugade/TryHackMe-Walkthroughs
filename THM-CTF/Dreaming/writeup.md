@@ -104,6 +104,6 @@ Start a `netcat` listener on our machine and wait for connection :
 </p>
 
 ## 3. What is the Morpheus Flag?
-WEthe power of find, to find files with SUID set
+WE the power of find, to find files with SUID set
 
 
