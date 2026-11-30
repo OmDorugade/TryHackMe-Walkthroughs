@@ -109,7 +109,7 @@ We used the power of `find`, to find files with `SUID` permissions :
   <img width="940" height="365" alt="image" src="https://github.com/user-attachments/assets/c0a22b47-f279-4604-8724-c0b3a8770c7c" />
 </p>
 
-We added reverse shell code
+We added reverse shell code to get 
 
 
 
