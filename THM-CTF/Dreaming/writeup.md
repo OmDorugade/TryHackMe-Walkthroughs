@@ -104,7 +104,7 @@ Start a `netcat` listener on our machine and wait for connection :
 </p>
 
 ## 3. What is the Morpheus Flag?
-We used the power of `find`, to find files with `SUID`  :
+We used the power of `find`, to find files with `SUID` permissions :
 <p align="center">
   <img width="940" height="365" alt="image" src="https://github.com/user-attachments/assets/c0a22b47-f279-4604-8724-c0b3a8770c7c" />
 
