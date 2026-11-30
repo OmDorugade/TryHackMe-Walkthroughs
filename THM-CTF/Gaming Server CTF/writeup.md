@@ -52,7 +52,7 @@ This reveals a **private key**, which can be used for further exploitation.
 
 ### Cracking the Private Key
 
-* ```ssh2john```
+* ```ssh2john id```
 
 * ```john --wordlists dict.list --format=SSH idkey.hash```
 
