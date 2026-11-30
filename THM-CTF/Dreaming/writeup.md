@@ -110,7 +110,7 @@ We used the power of `find`, to find files with `SUID` permissions :
 </p>
 
 We added reverse shell code to get access of Morpheus :
-
+<p align="center">
   <img width="940" height="53" alt="image" src="https://github.com/user-attachments/assets/b05d0611-6a0c-443e-9bb0-7eb93962ea83" />
 
 
