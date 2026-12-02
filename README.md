@@ -43,8 +43,7 @@ TryHackMe walkthroughs and CTF writeups created for self-practice and to help ot
 | 36 | Mustacchio | Linux / Web / PrivEsc | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Mustacchio/writeup.md) |
 | 37 | Chocalate Factory | Linux / Web / PrivEsc | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Chocalate%20Factory/writeup.md) |
 | 38 | Thompson | Linux / Web / PrivEsc | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Thompson/writeup.md) |
-| 39 | Dreaming | Linux / Web / PrivEsc | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Dreaming/writeup.md
-) |
+| 39 | Dreaming | Linux / Web / PrivEsc | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Dreaming/writeup.md) |
 
 
 
