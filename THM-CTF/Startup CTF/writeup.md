@@ -19,7 +19,8 @@ Then enumerate the machine using `nmap` for open ports :
 
 Using `gobuster` for directory enumeration and found a directory :
 <p align="center">
-
+  <img width="940" height="538" alt="image" src="https://github.com/user-attachments/assets/09fc2ca1-4de8-48eb-b46c-5f06ac8b7576" />
+</p>
 
 
 
