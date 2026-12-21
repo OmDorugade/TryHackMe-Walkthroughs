@@ -34,3 +34,13 @@ Uploading a Command Web shell so we can execute commands using `ftp` :
 
 
 
+
+
+
+
+
+
+
+
+
+
