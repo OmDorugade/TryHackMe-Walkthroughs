@@ -9,7 +9,8 @@
 ## 1. What is the secret spicy soup recipe?
 Start the machine and visited the site :
 <p align="center">
-
+  <img width="940" height="519" alt="image" src="https://github.com/user-attachments/assets/ad5b791e-acca-49cf-b157-6a25db7b49d1" />
+</p>
 
 
 
