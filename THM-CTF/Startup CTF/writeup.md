@@ -47,6 +47,6 @@ Start a `netcat` listener on our kali machine and got access :
   <img width="940" height="614" alt="image" src="https://github.com/user-attachments/assets/0d6ba944-3479-4ae3-bbe8-08c6283d1f72" />
 </p>
   
-
+Found a `pcap` file we need to analyze it so we started python server and transfer the file to our local kali mahine :
 
 
