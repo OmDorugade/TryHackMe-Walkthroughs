@@ -34,9 +34,8 @@ Uploading a Command Web shell so we can execute commands using `ftp` :
 
 Get the Web shell from [here](https://github.com/artyuum/simple-php-web-shell/blob/master/index.php) :
 <p align="center">
-
   <img width="940" height="743" alt="image" src="https://github.com/user-attachments/assets/1862f884-abad-4be6-8122-a3ae5e4f965e" />
-
+</p>
 
 
 
