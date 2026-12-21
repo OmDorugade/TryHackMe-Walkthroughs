@@ -12,6 +12,6 @@ Start the machine and visited the site :
   <img width="940" height="519" alt="image" src="https://github.com/user-attachments/assets/ad5b791e-acca-49cf-b157-6a25db7b49d1" />
 </p>
 
-Then enumerate the machine using `nmap`:
+Then enumerate the machine using `nmap` for open ports :
 
 
