@@ -24,7 +24,8 @@ Using `gobuster` for directory enumeration and found a directory :
 
 Visiting the `\files` directory and we will try to upload files using `ftp` :
 <p align="center">
-
+  <img width="919" height="597" alt="image" src="https://github.com/user-attachments/assets/538c0330-d137-4703-b8b3-b7b982cac8e4" />
+</p>
 
 
 
