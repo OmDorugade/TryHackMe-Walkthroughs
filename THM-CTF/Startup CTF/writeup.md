@@ -16,3 +16,14 @@ Then enumerate the machine using `nmap` for open ports :
 <p align="center">
   <img width="940" height="612" alt="image" src="https://github.com/user-attachments/assets/cb498782-632a-4b85-937f-1b7c0eb646c8" />
 </p>
+
+
+
+
+
+
+
+
+
+
+
