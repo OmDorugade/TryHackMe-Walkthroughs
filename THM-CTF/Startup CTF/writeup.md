@@ -18,6 +18,7 @@ Then enumerate the machine using `nmap` for open ports :
 </p>
 
 Using `gobuster` for directory enumeration :
+<p align="center">
 
 
 
