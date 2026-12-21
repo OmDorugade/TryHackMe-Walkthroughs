@@ -32,7 +32,7 @@ Get the Web shell from [here](https://github.com/artyuum/simple-php-web-shell/bl
   <img width="940" height="743" alt="image" src="https://github.com/user-attachments/assets/1862f884-abad-4be6-8122-a3ae5e4f965e" />
 </p>
 
-Uploading a Command Web shell so we can execute commands using `ftp` :
+Uploading the command Web shell so we can execute commands using `ftp` :
 <p align="center">
   <img width="940" height="490" alt="image" src="https://github.com/user-attachments/assets/6b941100-4952-4450-bc31-dff1b4a9f940" />
 </p>
