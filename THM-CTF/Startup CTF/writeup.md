@@ -52,6 +52,7 @@ Found a `pcap` file we need to analyze it so we started python server and transf
   <img width="872" height="167" alt="image" src="https://github.com/user-attachments/assets/add44054-65d6-4d08-98f3-6a3750b08c4b" />
 </p>
 
+<p align="center">
 
   <img width="940" height="250" alt="image" src="https://github.com/user-attachments/assets/f840e9a8-e446-4495-aad3-03984fc0d3bd" />
 
