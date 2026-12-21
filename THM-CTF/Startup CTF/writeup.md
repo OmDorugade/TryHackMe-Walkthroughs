@@ -5,3 +5,10 @@
 <div align="center">
   <img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/0a678b2a-5509-4f89-acf9-2cfdb8eb0dc2" />
 </div>
+
+## 1. What is the secret spicy soup recipe?
+
+
+
+
+
