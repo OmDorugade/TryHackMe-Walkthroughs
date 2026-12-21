@@ -1,5 +1,5 @@
 # <div align="center">[Startup CTF](https://tryhackme.com/room/startup)</div>
-<div align="center">Exploit a recent vulnerability and hack Webmin, a web-based system configuration tool.
+<div align="center">
 </div>
 
 <div align="center">
