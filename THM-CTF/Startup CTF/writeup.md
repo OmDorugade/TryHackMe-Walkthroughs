@@ -1,5 +1,5 @@
 # <div align="center">[Startup CTF](https://tryhackme.com/room/startup)</div>
-<div align="center">
+<div align="center">Abuse traditional vulnerabilities via untraditional means.
 </div>
 
 <div align="center">
