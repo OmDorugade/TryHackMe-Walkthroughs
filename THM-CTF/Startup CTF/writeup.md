@@ -8,7 +8,7 @@
 
 ## 1. What is the secret spicy soup recipe?
 Start the machine and visited the site :
-
+<p align="center">
 
 
 
