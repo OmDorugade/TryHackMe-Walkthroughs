@@ -13,5 +13,5 @@ Start the machine and visited the site :
 </p>
 
 Then enumerate the machine using `nmap` for open ports :
-
+<p align="center">
 
