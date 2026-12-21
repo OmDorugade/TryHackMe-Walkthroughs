@@ -43,8 +43,9 @@ Now we can get reverse shell :
 </p>
 
 Start a `netcat` listener on our kali machine and got access :
+<p align="center">
 
-
+  
 
 
 
