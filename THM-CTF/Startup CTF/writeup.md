@@ -38,6 +38,7 @@ Uploading the command Web shell so we can execute commands using `ftp` :
 </p>
 
 Now we can get reverse shell :
+<p align="center">
 
 
 
