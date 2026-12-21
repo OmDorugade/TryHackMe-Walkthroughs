@@ -39,7 +39,7 @@ Uploading the command Web shell so we can execute commands using `ftp` :
 
 Now we can get reverse shell :
 <p align="center">
-  ![Uploading image.png…]()
+  <img width="940" height="316" alt="image" src="https://github.com/user-attachments/assets/21d5a1b5-baa0-4010-ba47-9be6690de745" />
 </p>
 
 
