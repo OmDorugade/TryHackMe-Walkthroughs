@@ -23,6 +23,7 @@ Using `gobuster` for directory enumeration and found a directory :
 </p>
 
 Visiting the `\files` directory and we will try to upload files using `ftp` :
+<p align="center">
 
 
 
