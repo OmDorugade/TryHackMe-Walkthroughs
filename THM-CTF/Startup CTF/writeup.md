@@ -87,7 +87,7 @@ We did changes in that script and wrote reverse shell script :
 </p>
 
 Startup listener on our local machine and got access as `root` :
-
+<p align="center">
 
 
 
