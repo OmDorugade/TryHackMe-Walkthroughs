@@ -96,4 +96,3 @@ We did changes in that script and wrote reverse shell script :
 
 
 
-
