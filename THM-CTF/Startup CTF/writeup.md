@@ -70,8 +70,9 @@ Found the password :
   <img width="891" height="785" alt="image" src="https://github.com/user-attachments/assets/3a68a81a-b5e0-402f-82f5-a1fd76f5be1f" />
 </p>
 
-Using ssh we logged in :
+Using ssh we logged in and got our user flag:
 
+  <img width="1050" height="747" alt="image" src="https://github.com/user-attachments/assets/c8f61784-63af-46b9-847e-02471af38ff4" />
 
 
 
