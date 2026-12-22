@@ -68,7 +68,7 @@ Took some time and found that we have to follow stream of a packet :
 Found the password :
 <p align="center">
   <img width="891" height="785" alt="image" src="https://github.com/user-attachments/assets/3a68a81a-b5e0-402f-82f5-a1fd76f5be1f" />
-
+</p>
 
 
 
