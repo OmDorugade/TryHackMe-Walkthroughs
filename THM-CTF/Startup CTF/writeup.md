@@ -70,6 +70,7 @@ Found the password :
   <img width="891" height="785" alt="image" src="https://github.com/user-attachments/assets/3a68a81a-b5e0-402f-82f5-a1fd76f5be1f" />
 </p>
 
+Using ssh we logged in :
 
 
 
