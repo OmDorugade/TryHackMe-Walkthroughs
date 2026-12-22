@@ -75,6 +75,8 @@ Using ssh we logged in and got our user flag:
   <img width="1050" height="747" alt="image" src="https://github.com/user-attachments/assets/c8f61784-63af-46b9-847e-02471af38ff4" />
 </p>
 
+## 2. What are the contents of root.txt?
+
 
 
 
