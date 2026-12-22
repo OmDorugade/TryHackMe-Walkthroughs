@@ -83,3 +83,14 @@ We did `sudo -l` but we cannot then did `ls -la` and found a script that can run
 
 
 
+
+
+
+
+
+
+
+
+
+
+
