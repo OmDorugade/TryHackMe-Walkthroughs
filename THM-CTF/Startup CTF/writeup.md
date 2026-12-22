@@ -76,7 +76,10 @@ Using ssh we logged in and got our user flag:
 </p>
 
 ## 2. What are the contents of root.txt?
-We did `sudo -l` but we cannot then did `ls -la` and found a script that can run as `root` 
+We did `sudo -l` but we cannot then did `ls -la` and found a script that can run as `root` :
+
+  <img width="940" height="735" alt="image" src="https://github.com/user-attachments/assets/0d882bd7-5b72-4410-9e72-694880b16701" />
+
 
 
 
