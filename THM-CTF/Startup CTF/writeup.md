@@ -88,6 +88,7 @@ We did changes in that script and wrote reverse shell script :
 
 Startup listener on our local machine and got access as `root` :
 <p align="center">
+  <img width="993" height="532" alt="image" src="https://github.com/user-attachments/assets/cb637ad4-f433-415d-a9e1-4838d64c73f9" />
 
 
 
