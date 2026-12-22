@@ -62,6 +62,7 @@ Found a `pcap` file we need to analyze it so we started python server and transf
 
 Took some time and found that we have to follow stream of a packet :
 <p align="center">
+  <img width="940" height="401" alt="image" src="https://github.com/user-attachments/assets/9378a6aa-b569-4fa0-b06f-379c2c659910" />
 
 
 
