@@ -81,6 +81,8 @@ We did `sudo -l` but we cannot then did `ls -la` and found a script that can run
   <img width="940" height="735" alt="image" src="https://github.com/user-attachments/assets/0d882bd7-5b72-4410-9e72-694880b16701" />
 </p>
 
+We did changes in that script and wrote reverse shell script :
+
 
 
 
