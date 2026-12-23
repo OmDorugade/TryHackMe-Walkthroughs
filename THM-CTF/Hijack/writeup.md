@@ -32,7 +32,7 @@ We have password list from admin and text message :
   <img width="940" height="171" alt="image" src="https://github.com/user-attachments/assets/acd34ec2-ec78-4e1b-a840-0c43639691a6" />
 </p>
 
-Further we have to tried many authenication attacks on the sign up page like enumerating user , rate limiting and tried to sign up as user and found that user cookies are base64 encoded after decoding it we found it is stored like this username:hashedpassword we can use python to automate it and get admin session :
+Further we have to tried many authenication attacks on the sign up page like enumerating user , rate limiting and tried to sign up as user and found that user cookies are base64 encoded after decoding it we found it is stored like this username:hashedpassword we can use python to automate it and get admin session Code is attached in this repo :
 <p align="center">
   <img width="940" height="394" alt="image" src="https://github.com/user-attachments/assets/76751831-df37-42c6-a9b7-29f4237866e1" />
 </p>
