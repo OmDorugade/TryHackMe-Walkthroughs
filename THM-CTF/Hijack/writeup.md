@@ -28,9 +28,9 @@ Login into `FTP` using the credentials we found and got 2 more text files on `FT
 </p>
 
 We have password list from admin and text message :
-
+<p align="center">
   <img width="940" height="171" alt="image" src="https://github.com/user-attachments/assets/acd34ec2-ec78-4e1b-a840-0c43639691a6" />
-
+</p>
 
 
 
