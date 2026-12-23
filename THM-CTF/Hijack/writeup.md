@@ -44,7 +44,7 @@ Found the cookie and password use them in current section and gain admin access 
 
 <p align="center">
   <img width="1036" height="43" alt="image" src="https://github.com/user-attachments/assets/59774470-840c-435a-8438-90544e93f49e" />
-
+</p>
 
 
 
