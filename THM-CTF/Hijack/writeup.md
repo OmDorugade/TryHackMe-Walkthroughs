@@ -14,6 +14,7 @@ Started performing `nmap` to check for open ports :
 
 Learned about how to abuse `NFS` i.e mount and look what share we can access :
 
+  <img width="817" height="762" alt="image" src="https://github.com/user-attachments/assets/01622d07-11ce-4bdd-a175-c39809cd72bb" />
 
 
 
