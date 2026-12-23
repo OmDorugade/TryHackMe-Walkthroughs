@@ -46,7 +46,7 @@ TryHackMe walkthroughs and CTF writeups created for self-practice and to help ot
 | 37 | Chocolate Factory | Linux / Web / Cryptography / Steganography / PrivEsc | Web enumeration, directory discovery, password cracking, steganography, cryptographic analysis, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Chocalate%20Factory/writeup.md) |
 | 38 | Thompson | Linux / Tomcat / Web / SSH / PrivEsc | Apache Tomcat enumeration, default credential testing, WAR file deployment, reverse shell exploitation, SSH access and sudo privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Thompson/writeup.md) |
 | 39 | Dreaming | Linux / Web / Python / PrivEsc | Web enumeration, directory brute-forcing, exposed credentials, Python library hijacking, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Dreaming/writeup.md) |
-| 39 | Startup CTF | Linux / Web / Python / PrivEsc | Web enumeration, directory brute-forcing, exposed credentials, Python library hijacking, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Dreaming/writeup.md) |
+| 39 | Startup CTF | Linux / Web / Python / PrivEsc | Web enumeration, directory brute-forcing, exposed credentials, Python library hijacking, SSH access and Linux privilege escalation. | [View]() |
 ---
 
 ## 🛠️ Skills Practiced Across These Rooms
