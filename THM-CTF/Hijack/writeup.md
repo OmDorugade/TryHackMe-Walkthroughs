@@ -47,9 +47,9 @@ Found the cookie and password use them in current section and gain admin access 
 </p>
 
 Got access and now we can use reverse shell command and get CLI access :
-
+<p align="center">
   <img width="940" height="363" alt="image" src="https://github.com/user-attachments/assets/0accd05e-f098-4c07-9195-4e3ec815f118" />
-
+</p>
 
 
 
