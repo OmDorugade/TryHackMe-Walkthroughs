@@ -74,3 +74,17 @@ Learned about how shared library hijacking can be performed,We’ll provide a ma
 
 Compile as a shared object with the exact library name Apache expects:
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
