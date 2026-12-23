@@ -69,4 +69,3 @@ Using the above credentials changed from `www-data` to `rick` and got user flag 
 
 
 
-
