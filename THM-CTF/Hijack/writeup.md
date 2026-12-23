@@ -51,7 +51,7 @@ Got access as admin and now we can use reverse shell command and get CLI access 
   <img width="940" height="363" alt="image" src="https://github.com/user-attachments/assets/0accd05e-f098-4c07-9195-4e3ec815f118" />
 </p>
 
-
+We searched a bit and found out credentials in `config.php` file : 
 
 
 
