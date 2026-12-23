@@ -55,5 +55,16 @@ We searched a bit and found out credentials in `config.php` file :
 <p align="center">
   <img width="877" height="757" alt="image" src="https://github.com/user-attachments/assets/f67ac92f-1c5d-43e9-8090-ed5dc4871455" />
 </p>
-  
+
+Using the above credentials changed from `www-data` to `rick` and got user flag :
+
+
+
+
+
+
+
+
+
+
 
