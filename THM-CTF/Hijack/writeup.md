@@ -32,7 +32,9 @@ We have password list from admin and text message :
   <img width="940" height="171" alt="image" src="https://github.com/user-attachments/assets/acd34ec2-ec78-4e1b-a840-0c43639691a6" />
 </p>
 
+Further we have to tried many authenication attacks on the sign up page like enumerating user , rate limiting and tried to sign up as user and found that user cookies are base64 encoded :
 
+  
 
 
 
