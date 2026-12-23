@@ -69,6 +69,7 @@ Finding rick can run `apache2` as `root`, without password, with environment var
 
 Learned about how shared library hijacking can be performed,We’ll provide a malicious libcrypt.so.1 that spawns a root shell when Apache loads it :
 
+  <img width="659" height="714" alt="image" src="https://github.com/user-attachments/assets/1edf118b-4b62-4815-ba72-f156b4046fcd" />
 
 
 
