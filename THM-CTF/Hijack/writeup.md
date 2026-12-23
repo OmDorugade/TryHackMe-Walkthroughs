@@ -19,6 +19,7 @@ Learned about how to abuse `NFS` i.e mount and look what share we can access :
 
 Found credentials for `FTP` in text file :
 
+  <img width="651" height="141" alt="image" src="https://github.com/user-attachments/assets/63ad734a-3add-4bad-bc2d-9f99ff6fd9a0" />
 
 
 
