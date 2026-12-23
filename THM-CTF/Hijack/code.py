@@ -2,7 +2,8 @@ import hashlib
 import base64
 import requests
 
-URL = "http://10.49.133.193/administration.php"
+#Change the ip overhere
+URL = "http://ip/administration.php"
 
 with open ("/home/kali/.passwords_list.txt", 'r') as _f:
     data = [x.strip() for x in _f.readlines()]
