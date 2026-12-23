@@ -1,4 +1,4 @@
-# <div align="center">[Hijack CTF](https://tryhackme.com/room/glitch)</div>
+# <div align="center">[Hijack CTF]()</div>
 <div align="center">Challenge showcasing a web app and simple privilege escalation. Can you find the glitch?
 </div>
 
