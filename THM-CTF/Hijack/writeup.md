@@ -22,7 +22,7 @@ Found credentials for `FTP` in text file :
   <img width="651" height="141" alt="image" src="https://github.com/user-attachments/assets/63ad734a-3add-4bad-bc2d-9f99ff6fd9a0" />
 </p>
 
-
+Login into `FTP` using the credentials we found and got 2 more text files on `FTP` :
 
 
 
