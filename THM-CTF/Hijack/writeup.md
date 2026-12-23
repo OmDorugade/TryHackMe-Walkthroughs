@@ -7,7 +7,7 @@
 </div>
 
 ## 1. What is the user flag?
-Start performing `nmap` to check for open ports :
+Started performing `nmap` to check for open ports :
 
 
 
