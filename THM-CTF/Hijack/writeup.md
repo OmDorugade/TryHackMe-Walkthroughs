@@ -12,5 +12,5 @@ Started performing `nmap` to check for open ports :
   <img width="940" height="883" alt="image" src="https://github.com/user-attachments/assets/c81eb136-83b8-4f33-8904-60c9c3c71f22" />
 </p>
 
-
+Learned about how to abuse `NFS`
 
