@@ -80,7 +80,7 @@ gcc -shared -fPIC hijack.c -o /tmp/libcrypt.so.1
   <img width="715" height="65" alt="image" src="https://github.com/user-attachments/assets/f1149f7e-00d1-4482-99cd-ba5ae062d22f" />
 </p>
 
-
+Run `apache2` via sudo with our library path injected i.e in `/tmp` :
 
 
 
