@@ -62,7 +62,7 @@ Using the above credentials changed from `www-data` to `rick` and got user flag 
 </p>
 
 ## 2.What is the root flag?
-Then did `sudo -l` one of the linux privilege escalation technique : 
+Finding: rick can run `apache2` as `root`, without password, with environment variables honored (notably LD_LIBRARY_PATH) : 
 
 
 
