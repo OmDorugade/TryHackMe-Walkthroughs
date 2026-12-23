@@ -62,10 +62,10 @@ Using the above credentials changed from `www-data` to `rick` and got user flag 
 </p>
 
 ## 2.What is the root flag?
-Finding: rick can run `apache2` as `root`, without password, with environment variables honored (notably LD_LIBRARY_PATH) : 
-
+Finding rick can run `apache2` as `root`, without password, with environment variables honored (notably LD_LIBRARY_PATH) : 
+<p align="center">
   <img width="940" height="205" alt="image" src="https://github.com/user-attachments/assets/a315e87b-f78d-4f9e-9362-e4f1c4103684" />
-
+</p>
 
 
 
