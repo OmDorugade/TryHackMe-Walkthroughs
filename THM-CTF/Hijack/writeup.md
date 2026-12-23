@@ -72,5 +72,5 @@ Learned about how shared library hijacking can be performed,We’ll provide a ma
   <img width="659" height="714" alt="image" src="https://github.com/user-attachments/assets/1edf118b-4b62-4815-ba72-f156b4046fcd" />
 </p>
 
-
+Compile as a shared object with the exact library name Apache expects:
 
