@@ -84,9 +84,9 @@ Run `apache2` via sudo with our library path injected i.e in `/tmp` and got the 
 ```
 sudo LD_LIBRARY_PATH=/tmp /usr/sbin/apache2 -f /etc/apache2/apache2.conf -d /etc/apache2
 ```
-
+<p align="center">
   <img width="895" height="361" alt="image" src="https://github.com/user-attachments/assets/0b029a9a-c1e7-4dee-afff-eb29b328ddcf" />
-
+</p>
 
 
 
