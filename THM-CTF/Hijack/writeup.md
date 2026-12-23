@@ -38,9 +38,9 @@ Further we have to tried many authenication attacks on the sign up page like enu
 </p>
 
 Found the cookie and password use them in current section and gain admin access :
-
+<p align="center">
   <img width="865" height="97" alt="image" src="https://github.com/user-attachments/assets/0ce775c7-1977-49f0-8197-71f215788a36" />
-
+</p>
 
 
 
