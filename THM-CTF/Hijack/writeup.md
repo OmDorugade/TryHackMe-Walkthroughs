@@ -73,7 +73,9 @@ Learned about how shared library hijacking can be performed,We’ll provide a ma
 </p>
 
 Compile as a shared object with the exact library name Apache expects:
-
+```
+gcc -shared -fPIC hijack.c -o /tmp/libcrypt.so.1
+```
 
 
 
