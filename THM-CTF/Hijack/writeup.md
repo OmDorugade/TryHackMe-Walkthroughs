@@ -76,9 +76,9 @@ Compile as a shared object with the exact library name Apache expects:
 ```
 gcc -shared -fPIC hijack.c -o /tmp/libcrypt.so.1
 ```
-
+<p align="center">
   <img width="715" height="65" alt="image" src="https://github.com/user-attachments/assets/f1149f7e-00d1-4482-99cd-ba5ae062d22f" />
-
+</p>
 
 
 
