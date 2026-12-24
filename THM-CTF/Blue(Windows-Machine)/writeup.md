@@ -23,9 +23,9 @@ Using the THM guide we have to search for `ms17-010` smb vulnerability and abuse
 </p>
 
 Yes it is Eternal Blue Vulnerability , Using the metasploit module `exploit/windows/smb/ms17_010_eternalblue` exploit it :
-
+<p align="center">
   <img width="940" height="521" alt="image" src="https://github.com/user-attachments/assets/035bc4b2-b6ae-4c93-9b9a-88079a9b96d5" />
-
+</p>
 
 
 
