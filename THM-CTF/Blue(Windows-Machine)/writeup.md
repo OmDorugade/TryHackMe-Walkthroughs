@@ -7,7 +7,9 @@
 </div>
 
 ## 1.Initial Recon and Access
+Using `nmap` scan for open ports :
 
+  
 
 
 
