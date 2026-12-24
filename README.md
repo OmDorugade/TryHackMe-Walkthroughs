@@ -47,7 +47,7 @@ TryHackMe walkthroughs and CTF writeups created for self-practice and to help ot
 | 38 | Thompson | Linux / Tomcat / Web / SSH / PrivEsc | Apache Tomcat enumeration, default credential testing, WAR file deployment, reverse shell exploitation, SSH access and sudo privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Thompson/writeup.md) |
 | 39 | Dreaming | Linux / Web / Python / PrivEsc | Web enumeration, directory brute-forcing, exposed credentials, Python library hijacking, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Dreaming/writeup.md) |
 | 40 | Startup CTF | Linux / Web / Python / PrivEsc | Web enumeration, Wireshark ,directory brute-forcing, exposed credentials, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Startup%20CTF/writeup.md) |
-| 40 | Startup CTF | Linux / Web / Python / PrivEsc | Web enumeration, Wireshark ,directory brute-forcing, exposed credentials, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Startup%20CTF/writeup.md) |
+| 41 | Startup CTF | Linux / Web / Python / PrivEsc | Web enumeration, Wireshark ,directory brute-forcing, exposed credentials, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Startup%20CTF/writeup.md) |
 ---
 
 ## 🛠️ Skills Practiced Across These Rooms
