@@ -33,9 +33,9 @@ Set the LHOSTS,RHOSTS,LPORT and run the module :
 </p>
 
 Set the target and exploit it :
-
+<p align="center">
   <img width="940" height="488" alt="image" src="https://github.com/user-attachments/assets/f7c06d98-891e-431d-a949-1468c9a05b10" />
-
+</p>
 
 
 
