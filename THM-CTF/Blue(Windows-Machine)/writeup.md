@@ -64,7 +64,8 @@ Cracked the password using `john` :
 
 We can use `search`,`find` or `locate` to find where are the file in the windows :
 
-  
+  <img width="887" height="738" alt="image" src="https://github.com/user-attachments/assets/6093d5ec-692f-4ee4-9d82-805388cacc0e" />
+
 
 
 
