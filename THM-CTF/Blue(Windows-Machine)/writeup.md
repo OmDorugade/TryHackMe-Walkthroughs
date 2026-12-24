@@ -48,9 +48,9 @@ Converted the Windows Shell to meterpreter session so we can use linux commands 
 </p>
 
 Got the meterpreter shell and now we can execute linux commands on Windows machine :
-
+<p align="center">
   <img width="940" height="747" alt="image" src="https://github.com/user-attachments/assets/a55c7aeb-f0c1-477d-b0a5-064bc0a4b6d0" />
-
+</p>
 
 
 
