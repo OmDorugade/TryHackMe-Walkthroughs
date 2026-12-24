@@ -62,7 +62,7 @@ Cracked the password using `john` :
   <img width="897" height="302" alt="image" src="https://github.com/user-attachments/assets/56e3585f-ae9f-4b65-a2bd-a5433893e50d" />
 </p>
 
-We can use `search`,`find` or `locate` to find where are the file in the windows :
+We can use `search`,`find` or `locate` to find where are the file in the windows and found the first and second flag :
 <p align="center">
   <img width="887" height="738" alt="image" src="https://github.com/user-attachments/assets/6093d5ec-692f-4ee4-9d82-805388cacc0e" />
 </p>
