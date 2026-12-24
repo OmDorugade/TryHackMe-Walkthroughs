@@ -53,9 +53,8 @@ Got the meterpreter shell and now we can execute linux commands on Windows machi
 </p>
 
 Using `hashdump` command we dumped all hashes for accounts so we can crack it offline using `john` :
-
+<p align="center">
   <img width="842" height="183" alt="image" src="https://github.com/user-attachments/assets/decfd866-76d9-4512-972d-f196466914b6" />
-
-
+</p>
 
 
