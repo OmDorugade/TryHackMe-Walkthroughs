@@ -38,9 +38,9 @@ Set the target and exploit it :
 </p>
 
 We got the Shell of the target machine :
-
+<p align="center">
   <img width="940" height="826" alt="image" src="https://github.com/user-attachments/assets/15700f57-4f93-48cc-aec0-ae1f7ec0627c" />
-
+</p>
 
 
 
