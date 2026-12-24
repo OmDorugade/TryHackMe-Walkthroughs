@@ -43,9 +43,9 @@ We got the Shell of the target machine :
 </p>
 
 Converted the Windows Shell to meterpreter session so we can use linux commands using meterpreter session :
-
+<p align="center">
   <img width="940" height="520" alt="image" src="https://github.com/user-attachments/assets/8403eee0-c451-4366-9a44-f8ab78ff18b4" />
-
+</p>
 
 
 
