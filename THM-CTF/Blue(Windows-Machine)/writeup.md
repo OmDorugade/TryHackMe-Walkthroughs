@@ -9,7 +9,8 @@
 ## 1.Initial Recon and Access
 Using `nmap` scan for open ports :
 
-  
+  <img width="940" height="933" alt="image" src="https://github.com/user-attachments/assets/aa44980c-9f08-42e4-b8b9-82ed5b92a914" />
+
 
 
 
