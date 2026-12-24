@@ -69,8 +69,10 @@ We can use `search`,`find` or `locate` to find where are the file in the windows
 
 Got the second and third flag :
 
-  
+  <img width="891" height="453" alt="image" src="https://github.com/user-attachments/assets/e0abab98-3d60-4518-94bd-f7c79d8b2689" />
 
+
+  <img width="965" height="127" alt="image" src="https://github.com/user-attachments/assets/a3d4dc62-8380-4c7f-9abc-39235b661d9f" />
 
 
 
