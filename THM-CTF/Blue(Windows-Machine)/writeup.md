@@ -28,8 +28,9 @@ Yes it is Eternal Blue Vulnerability , Using the metasploit module `exploit/wind
 </p>
 
 Set the LHOSTS,RHOSTS,LPORT and run the module :
+<p align="center">
+  <img width="940" height="601" alt="image" src="https://github.com/user-attachments/assets/6facd114-6092-4907-a3f7-e1684ba2e1f7" />
 
-  
 
 
 
