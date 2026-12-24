@@ -14,7 +14,8 @@ Using `nmap` scan for open ports :
 
 Using `nmap` script and vulnerability switch to find vulnerable service on 135,139,445 ports :
 
-  
+  <img width="940" height="616" alt="image" src="https://github.com/user-attachments/assets/8277f945-a95c-4a22-a75a-b8d03f784de7" />
+
 
 
 
