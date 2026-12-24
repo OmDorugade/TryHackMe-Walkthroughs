@@ -17,7 +17,9 @@ Using `nmap` script and vulnerability switch to find vulnerable service on 135,1
   <img width="940" height="616" alt="image" src="https://github.com/user-attachments/assets/8277f945-a95c-4a22-a75a-b8d03f784de7" />
 </p>
 
+Using the THM guide we have to search for `ms17-010` smb vulnerability and abuse it :
 
+  
 
 
 
