@@ -58,10 +58,9 @@ Using `hashdump` command we dumped all hashes for accounts so we can crack it of
 </p>
 
 Cracked the password using `john` :
-
+<p align="center">
   <img width="897" height="302" alt="image" src="https://github.com/user-attachments/assets/56e3585f-ae9f-4b65-a2bd-a5433893e50d" />
-
-
+</p>
 
 
 
