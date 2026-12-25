@@ -48,7 +48,7 @@ TryHackMe walkthroughs and CTF writeups created for self-practice and to help ot
 | 39 | Dreaming | Linux / Web / Python / PrivEsc | Web enumeration, directory brute-forcing, exposed credentials, Python library hijacking, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Dreaming/writeup.md) |
 | 40 | Startup CTF | Linux / Web / Python / PrivEsc | Web enumeration, Wireshark ,directory brute-forcing, exposed credentials, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Startup%20CTF/writeup.md) |
 | 41 | Hijack CTF | Linux / Web / Python / PrivEsc | Web enumeration,NFS enumeration and exploitation ,directory brute-forcing, exposed credentials, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Hijack/writeup.md) |
-| 42 | Blue(Windows Machine) | Windows Exploitation / Privilege Escalation | Web enumeration,NFS enumeration and exploitation ,directory brute-forcing, exposed credentials, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Hijack/writeup.md) |
+| 42 | Blue(Windows Machine) | Windows Exploitation / Privilege Escalation | Learn about Windows SMB vulnerabilities,Eternal Blue,Metasploit modules, identify security weaknesses, gain remote access in a lab environment, and understand privilege escalation and system security. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Hijack/writeup.md) |
 ---
 
 ## 🛠️ Skills Practiced Across These Rooms
