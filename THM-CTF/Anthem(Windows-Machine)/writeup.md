@@ -7,7 +7,7 @@
 </div>
 
 ## 1.What is Flag 1?
-
+Started by performing `nmap` 
 
 
 
