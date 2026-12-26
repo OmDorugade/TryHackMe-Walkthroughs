@@ -1,1 +1,7 @@
+# <div align="center">[All in One](https://tryhackme.com/room/allinonemj)</div>
+<div align="center">This is a fun box where you will get to exploit the system in several ways. Few intended and unintended paths to getting user and root access.
+</div>
 
+<div align="center">
+  <img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/b27259bc-8863-43e0-a040-4255f212bfa7" />
+</div>
