@@ -19,7 +19,7 @@ First things to check on a website is `robots.txt` or `sitemap.xml` :
 
 Visiting the website and looking at the source code found a flag :
 <p align="center">
-  <img width="888" height="318" alt="image" src="https://github.com/user-attachments/assets/311f7731-cc91-4de7-8d41-9224540e5e95" />
+  
 </p>
 
 Found another flag for different web directory path :
