@@ -13,8 +13,9 @@ Started by performing `nmap` on the target machine :
 </p>
 
 First things to check on a website is `robots.txt` or `sitemap.xml` :
-
-  
+<p align="center">
+  <img width="892" height="342" alt="image" src="https://github.com/user-attachments/assets/c69b5690-1cc4-4c92-a7d7-bf05b65d3e28" />
+</p>
 
 
 
