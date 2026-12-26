@@ -19,6 +19,7 @@ First things to check on a website is `robots.txt` or `sitemap.xml` :
 
 Visiting the website and looking at the source code found a flag :
 
+  <img width="888" height="319" alt="image" src="https://github.com/user-attachments/assets/0ed3f2cc-dcb9-46c4-bf63-3fac4a26794d" />
 
 
 
