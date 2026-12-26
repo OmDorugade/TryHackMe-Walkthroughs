@@ -24,7 +24,7 @@ Visiting the website and looking at the source code found a flag :
 
 Found another flag for different web directory path :
 <p align="center">
-  <img width="880" height="655" alt="image" src="https://github.com/user-attachments/assets/b86ad4a4-9bb3-46a7-bbc9-3c5e258f1742" />
+  <img width="888" height="318" alt="image" src="https://github.com/user-attachments/assets/311f7731-cc91-4de7-8d41-9224540e5e95" />
 </p>
 
 
