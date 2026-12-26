@@ -1,5 +1,5 @@
 # <div align="center">[Anthem](https://tryhackme.com/room/anthem)</div>
-<div align="center">This is a fun box where you will get to exploit the system in several ways. Few intended and unintended paths to getting user and root access.
+<div align="center">
 </div>
 
 <div align="center">
