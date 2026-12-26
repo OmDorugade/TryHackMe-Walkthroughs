@@ -9,7 +9,8 @@
 ## 1.What is Flag 1?
 Started by performing `nmap` on the target machine :
 
-  
+  <img width="940" height="655" alt="image" src="https://github.com/user-attachments/assets/6c1d7f9e-063f-4881-90ab-62524fce6723" />
+
 
 
 
