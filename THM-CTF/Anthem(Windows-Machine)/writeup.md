@@ -45,7 +45,7 @@ We tried default usernames and passwords but it did not worked , Then remembered
 
 We know that `3389` port is open so we can use `rdesktop` or `xfreerdp` and try the same username and password :
 
-
+  
 
 
 
