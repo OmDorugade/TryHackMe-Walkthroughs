@@ -38,7 +38,7 @@ Found the last flag for spot the flag ones :
 </p>
 
 ## 2.Gain initial access to the machine, what is the contents of user.txt?
-We tried default usernames and passwords but it did not worked , Then remembered the poem and used initials of `Solomon Grundy` 
+We tried default usernames and passwords but it did not worked , Then remembered the poem and used initials of `Solomon Grundy` and password from one of 
 
 
 
