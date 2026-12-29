@@ -35,7 +35,7 @@ Found another flag for different web directory path :
 Found the last flag for spot the flag ones :
 <p align="center">
   <img width="888" height="273" alt="image" src="https://github.com/user-attachments/assets/11b4d769-d0df-441b-b8d5-22f4d9aa0a6d" />
-
+</p>
 
 
 
