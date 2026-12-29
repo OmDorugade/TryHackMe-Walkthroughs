@@ -43,7 +43,7 @@ We tried default usernames and passwords but it did not worked , Then remembered
   <img width="940" height="662" alt="image" src="https://github.com/user-attachments/assets/c0ca5dd6-f821-4fcc-bf58-cbb8ce070b0a" />
 </p>
 
-We know that `3389` port is open so we can use `rdesktop` or `xfreerdp`
+We know that `3389` port is open so we can use `rdesktop` or `xfreerdp` and try the same username and password :
 
 
 
