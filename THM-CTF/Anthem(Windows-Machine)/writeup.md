@@ -51,7 +51,7 @@ We know that `3389` port is open so we can use `rdesktop` or `xfreerdp` and try 
 ## 3.Can we spot the admin password?
 Then either using `winpeas` or using `icals` and `find` command we found this hidden file :
 ```
-for /f "delims=" %F in ('dir /a:h-d /s /b "C:\Your\Folder"') do @icacls "%F" /c | find /i "NT AUTHORITY\SYSTEM" >nul && echo %F
+for /f "delims=" %F in ('dir /a:h-d /s /b C:\') do @icacls "%F" /c 2>nul | find /i "NT AUTHORITY\SYSTEM" >nul && echo %F
 ```
 
 
