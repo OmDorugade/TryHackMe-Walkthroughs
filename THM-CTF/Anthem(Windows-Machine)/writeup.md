@@ -65,4 +65,3 @@ for /f "delims=" %F in ('dir /a:h-d /s /b C:\') do @icacls "%F" /c 2>nul | find 
 
 
 
-
