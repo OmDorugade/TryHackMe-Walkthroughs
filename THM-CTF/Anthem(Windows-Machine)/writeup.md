@@ -49,7 +49,7 @@ We know that `3389` port is open so we can use `rdesktop` or `xfreerdp` and try 
 </p>
 
 ## 3.Can we spot the admin password?
-
+Then either using `winpeas` or using `icals` and `find` command we found this hidden file :
 
 
 
