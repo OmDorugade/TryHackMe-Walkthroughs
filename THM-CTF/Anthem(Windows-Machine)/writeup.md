@@ -67,6 +67,7 @@ Use manual approach mentioned below :
 •	We get the admin password!
 ```
 
+  <img width="940" height="673" alt="image" src="https://github.com/user-attachments/assets/5cd3fbec-f641-47e8-b4c1-8957f5fa37e0" />
 
 
 
