@@ -55,7 +55,7 @@ for /f "delims=" %F in ('dir /a:h-d /s /b C:\') do @icacls "%F" /c 2>nul | find 
 ```
 OR 
 Use manual approach mentioned below :
-``
+```
 •	Open File Explorer.
 •	Go to This PC → Local Disk C.
 •	Click View → Enable Hidden Files.
@@ -65,7 +65,7 @@ Use manual approach mentioned below :
 •	Right-click → Properties → Security → Edit.
 •	Add User: SG
 •	We get the admin password!
-``
+```
 
 
 
