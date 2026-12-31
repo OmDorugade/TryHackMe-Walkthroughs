@@ -78,6 +78,6 @@ Now open the `restore` file again we should be able to see password :
 
 Now we can login as Administrator user with the password :
 <p align="center">
-
+  
 
 
