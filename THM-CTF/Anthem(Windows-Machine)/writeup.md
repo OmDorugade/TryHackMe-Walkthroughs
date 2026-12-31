@@ -72,9 +72,9 @@ Use manual approach mentioned below :
 </p>
 
 Now open the `restore` file again we should be able to see password :
-
+<p align="center">
   <img width="876" height="592" alt="image" src="https://github.com/user-attachments/assets/a78048ff-3280-4cf0-ab91-f92b1b17bdda" />
-
+</p>
 
 
 
