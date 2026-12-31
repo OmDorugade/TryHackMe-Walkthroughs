@@ -71,7 +71,7 @@ Use manual approach mentioned below :
   <img width="940" height="673" alt="image" src="https://github.com/user-attachments/assets/5cd3fbec-f641-47e8-b4c1-8957f5fa37e0" />
 </p>
 
-Now check the `restore`
+Now check the `restore` file again we should be able to see password
 
 
 
