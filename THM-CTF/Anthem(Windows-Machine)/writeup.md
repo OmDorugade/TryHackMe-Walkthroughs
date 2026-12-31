@@ -53,7 +53,8 @@ Then either using `winpeas` or using `icals` and `find` command we found this hi
 ```
 for /f "delims=" %F in ('dir /a:h-d /s /b C:\') do @icacls "%F" /c 2>nul | find /i "NT AUTHORITY\SYSTEM" >nul && echo %F
 ```
-
+OR 
+Use manual approach mentioned below :
 
 
 
