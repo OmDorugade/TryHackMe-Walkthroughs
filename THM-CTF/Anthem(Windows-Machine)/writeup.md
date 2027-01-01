@@ -76,7 +76,7 @@ Now open the `restore` file again we should be able to see password :
   <img width="876" height="592" alt="image" src="https://github.com/user-attachments/assets/a78048ff-3280-4cf0-ab91-f92b1b17bdda" />
 </p>
 
-Now we can login as Administrator user with the password :
+Now we can login as `Administrator` user with the password :
 <p align="center">
   <img width="886" height="628" alt="image" src="https://github.com/user-attachments/assets/33849b98-c227-40d0-9ddc-9f9c43a35675" />
 </p>
