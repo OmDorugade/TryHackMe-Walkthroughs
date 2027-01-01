@@ -84,6 +84,7 @@ Now we can login as `Administrator` user with the password :
 Finally we found the root flag :
 <p align="center">
   <img width="820" height="341" alt="image" src="https://github.com/user-attachments/assets/82eb4102-3bc4-42df-8251-6af66a0a52a8" />
+</p>
 
 
 
