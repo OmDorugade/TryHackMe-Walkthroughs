@@ -50,8 +50,6 @@ TryHackMe walkthroughs and CTF writeups created for self-practice and to help ot
 | 41 | Hijack CTF | Linux / Web / Python / PrivEsc | Web enumeration,NFS enumeration and exploitation ,directory brute-forcing, exposed credentials, SSH access and Linux privilege escalation. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Hijack/writeup.md) |
 | 42 | Blue(Windows Machine) | Windows Exploitation / Privilege Escalation | Learn about Windows SMB vulnerabilities,Eternal Blue,Metasploit modules, identify security weaknesses, gain remote access in a lab environment, and understand privilege escalation and system security. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Blue(Windows-Machine)/writeup.md) |
 | 43 | Anthem(Windows Machine) | Windows Exploitation / Privilege Escalation | Learn about Windows SMB vulnerabilities,Eternal Blue,Metasploit modules, identify security weaknesses, gain remote access in a lab environment, and understand privilege escalation and system security. | [View](https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Blue(Windows-Machine)/writeup.md) |
-
-https://github.com/OmDorugade/TryHackMe-Walkthroughs/blob/main/THM-CTF/Anthem(Windows-Machine)/writeup.md
 ---
 
 ## 🛠️ Skills Practiced Across These Rooms
